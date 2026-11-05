@@ -1,0 +1,23 @@
+MURALIF — Quadro Digital de Tarefas e Recados
+
+ARQUIVOS
+- index.html: estrutura da página.
+- style.css: cores, fontes, espaçamentos e layout responsivo.
+- script.js: cadastro, pesquisa, filtros, concluir e excluir tarefas.
+
+FUNCIONALIDADES
+- Cadastrar tarefa com título, descrição e responsável.
+- Exibir cartões no mural.
+- Marcar como concluída e reabrir.
+- Excluir com confirmação.
+- Pesquisar por título, descrição ou responsável.
+- Filtrar tarefas por status.
+- Salvar os registros no armazenamento local do navegador (localStorage).
+
+IMPORTANTE
+Este protótipo não usa PHP nem MySQL e não envia dados para um servidor.
+Os registros ficam salvos somente no navegador e computador em que o site for aberto.
+Para a apresentação, isso permite demonstrar a interface sem configurar o banco de dados.
+
+
+O script.js foi simplificado e mantém cadastro, pesquisa, filtros, conclusão, reabertura e exclusão das tarefas.
